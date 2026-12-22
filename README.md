@@ -101,8 +101,9 @@ person, and code holds the final list to that inventory. Results can still vary 
 
 ## My part
 
-askier grew out of my engineering thesis, defended in April 2026. The first working version ran on n8n workflows
-with OpenAI models, MongoDB, MySQL and a Pinecone vector index that gave the chat knowledge about film production.
+askier grew out of my engineering thesis, defended in April 2026. I started much earlier, sending scenes to GPT-3
+and then GPT-4 through the OpenAI API. The first working version ran on n8n workflows with later OpenAI models,
+MongoDB, MySQL and a Pinecone vector index that gave the chat knowledge about film production.
 For the version I defended, I moved the analysis to Claude on AWS Bedrock: in my comparisons Claude read the script
 better and made fewer mistakes, though I didn't test that formally. The natural next step was to learn how agentic
 systems are built in code rather than configured in the Bedrock console, because code gives far more control. So I
